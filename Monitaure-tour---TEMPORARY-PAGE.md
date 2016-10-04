@@ -1,0 +1,1 @@
+This page will teach you the basics of Monitaure's alpha version.
