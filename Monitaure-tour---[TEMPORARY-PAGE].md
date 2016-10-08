@@ -11,11 +11,11 @@ An history of each check is kept, allowing Monitaure to generate two types of st
 
 ## Global statistics
 
-IMAGE
+![Global statistics](https://monitaure.io/images/tmp/global.png)
 
 ## Check-specific statistics
 
-IMAGE
+![Check-specific stats](https://monitaure.io/images/tmp/specific.png)
 
 # Getting started
 
@@ -33,7 +33,7 @@ In the table line that just appeared, fill the fields like so:
 
 When you're done, click the "OK" button to save the check.
 
-IMAGE
+![Creating a check](https://monitaure.io/images/tmp/check.png)
 
 You now have to wait for this check to start getting populated with data.
 Once your check is populated, the "waiting" pictogram is replaced with an "OK" pictogram.
