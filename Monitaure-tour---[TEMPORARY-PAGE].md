@@ -2,7 +2,38 @@ This page will teach you the basics of Monitaure's alpha version.
 
 # Monitaure's purpose
 Monitaure is a web service allowing system administrators to create "checks".
-Each "check" is defined by a name (useful only to you, so you can quickly identify which check does what), a domain name or an IP address, and a port number.
+Each "check" is defined by a name, a domain name or an IP address, and a port number.
 
 Once a "check" is defined, Monitaure will try to connect to the corresponding domain name or IP address, through the specified port, every 5 minutes.
-If that connection fails and the notifications are active for this check, you get instantly notified (through multiple ways, wich we will cover later).
+If that connection fails and the notifications are active for this check, you get instantly notified (more on this later).
+
+An history of each check is kept, allowing Monitaure to generate two types of statistics:
+
+## Global statistics
+
+<IMAGE>
+
+## Check-specific statistics
+
+<IMAGE>
+
+# Getting started
+
+First, you have to signup [here](https://monitaure.io/signup). You will receive a welcome email, containing a link to activate your account. Once this is done, you can log into the app and meet Monitaure alpha version dashboard. Of course, it is empty (for now).
+
+# Creating your first check
+
+To create your first check, click the "Add a check" button.
+In the table line that just appeared, fill the fields like so:
+
+1. Name: The name of your check. It isuseful only to you, so you can quickly identify which check does what ;
+2. Domain Name or IP: The domain name or IP address of the server you want to monitor ;
+3. Port: The port of the service you want to monitor ;
+4. Alerts: Use this slider to activate the notifications. More on this later.
+
+When you're done, click the "OK" button to save the check.
+
+You now have to wait for this check to start getting populated with data.
+Once your check is populated, the "waiting" pictogram is replaced with an "OK" pictogram.
+You can notice that the global statistics are now populated, and you can click on the newly created check's line to open its detailed statistics.
+You can now add more checks to monitor all your servers.
