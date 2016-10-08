@@ -27,7 +27,7 @@ To create your first check, click the "Add a check" button.
 In the table line that just appeared, fill the fields like so:
 
 1. Name: The name of your check. It isuseful only to you, so you can quickly identify which check does what ;
-2. Domain Name or IP: The domain name or IP address of the server you want to monitor ;
+2. Domain Name or IP: The domain name or IP address of the server you want to monitor. Do NOT enter an URL, or you won't be able to save the check ;
 3. Port: The port of the service you want to monitor ;
 4. Alerts: Use this slider to activate the notifications. More on this later.
 
