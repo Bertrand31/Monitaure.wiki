@@ -11,11 +11,11 @@ An history of each check is kept, allowing Monitaure to generate two types of st
 
 ## Global statistics
 
-<IMAGE>
+IMAGE
 
 ## Check-specific statistics
 
-<IMAGE>
+IMAGE
 
 # Getting started
 
