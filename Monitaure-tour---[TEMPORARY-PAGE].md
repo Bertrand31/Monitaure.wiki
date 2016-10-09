@@ -36,6 +36,8 @@ When you're done, click the "OK" button to save the check.
 ![Creating a check](https://monitaure.io/images/tmp/check.png)
 
 You now have to wait for this check to start getting populated with data.
+
 Once your check is populated, the "waiting" pictogram is replaced with an "OK" pictogram.
 You can notice that the global statistics are now populated, and you can click on the newly created check's line to open its detailed statistics.
+
 You can now add more checks to monitor all your servers.
