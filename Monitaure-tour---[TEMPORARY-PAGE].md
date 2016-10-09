@@ -19,7 +19,7 @@ An history of each check is kept, allowing Monitaure to generate two types of st
 
 # Getting started
 
-First, you have to signup [here](https://monitaure.io/signup). You will receive a welcome email, containing a link to activate your account. Once this is done, you can log into the app and meet Monitaure alpha version dashboard. Of course, it is empty (for now).
+First, you have to signup [here](https://monitaure.io/signup). You will receive a welcome email, containing a link to activate your account. Once this is done, you can [log into](https://monitaure.io/login) the app and meet Monitaure alpha version dashboard. Of course, it is empty (for now).
 
 # Creating your first check
 
