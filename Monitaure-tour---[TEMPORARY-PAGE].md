@@ -41,3 +41,20 @@ Once your check is populated, the "waiting" pictogram is replaced with an "OK" p
 You can notice that the global statistics are now populated, and you can click on the newly created check's line to open its detailed statistics.
 
 You can now add more checks to monitor all your servers.
+
+# Installing the app on your phone
+
+Since Monitaure is a progressive web app, it is able to work offline or in poor network conditions.
+
+You can also install it on your phone. After two visits, your browser will prompt you like so:
+
+![Install the app](https://monitaure.io/images/tmp/app-sw.png)
+
+You should notice a new icon on your homescreen:
+
+![Application icon](https://monitaure.io/images/tmp/app-icon.png)
+
+You can now start the app, even when you're offline or on a bad network:
+
+![Application](https://monitaure.io/images/tmp/app-android.png)
+![Application](https://monitaure.io/images/tmp/app-android2.png)
