@@ -50,10 +50,25 @@ You can also install it on your phone. After two visits, your browser will promp
 
 ![Install the app](https://monitaure.io/images/tmp/app-sw.png)
 
-After accepting to install the application, you should notice a new icon on your homescreen:
-![Application icon](https://monitaure.io/images/tmp/app-icon.png)
+After accepting to install the application, you should notice a new icon on your homescreen.
 
 You can now start the app, even when you're offline or on a bad network:
 
 ![Application](https://monitaure.io/images/tmp/app-android2.png)
 ![Application](https://monitaure.io/images/tmp/app-android.png)
+
+# Receiving notifications
+
+If, in Monitaure's dashboard, you chose to receive notifications for when one of your services goes down, you will receive push notifications and emails from Monitaure.
+
+For emails, no configuration is needed.
+
+For push notifications, if you installed the app on you phone, you automatically opted in:
+
+![Push notifications](https://monitaure.io/images/tmp/push-android.png)
+
+For you desktop browser, if it is Chrome or Firefox, you will need to allow Monitaure to send you notifications.
+Then, you will be able to receive notifications like so:
+
+![Push notifications](https://monitaure.io/images/tmp/push-chrome.png)
+![Push notifications](https://monitaure.io/images/tmp/push-firefox.png)
