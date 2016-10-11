@@ -71,4 +71,3 @@ For you desktop browser, if it is Chrome or Firefox, you will need to allow Moni
 Then, you will be able to receive notifications like so:
 
 ![Push notifications](https://monitaure.io/images/tmp/push-chrome.png)
-![Push notifications](https://monitaure.io/images/tmp/push-firefox.png)
