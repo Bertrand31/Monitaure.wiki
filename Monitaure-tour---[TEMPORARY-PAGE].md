@@ -50,9 +50,7 @@ You can also install it on your phone. After two visits, your browser will promp
 
 ![Install the app](https://monitaure.io/images/tmp/app-sw.png)
 
-You should notice a new icon on your homescreen:
-
-![Application icon](https://monitaure.io/images/tmp/app-icon.png)
+After accepting to install the application, you should notice a new icon on your homescreen: ![Application icon](https://monitaure.io/images/tmp/app-icon.png)
 
 You can now start the app, even when you're offline or on a bad network:
 
